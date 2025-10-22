@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react'
 import path from 'path'
 
 export default defineConfig({
-  base: '/post-generator/',
+  base: process.env.GITHUB_ACTIONS ? '/post-generator/' : '/',
   plugins: [react()],
   resolve: {
     alias: {
